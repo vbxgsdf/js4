@@ -12,8 +12,8 @@ alert(Age(name, birthYear, currentYear));
 
 
 function Example() {
-    let num1 = Math.floor(Math.random() * 20) + 1;
-    let num2 = Math.floor(Math.random() * 20) + 1;
+    let num1 = Math.floor(Math.random() * 10) + 1;
+    let num2 = Math.floor(Math.random() * 10) + 1;
 
     let operators = ["+", "-", "*", "/"];
     let operator = operators[Math.floor(Math.random() * operators.length)];
